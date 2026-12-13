@@ -713,7 +713,7 @@ body {
 @media (max-width: 600px) {
 
     .desk-background {
-        background-position: 20% center;
+        background-position: 50% center;
     }
 
     .site-header {
@@ -736,10 +736,10 @@ body {
     }
 
     .letter-hotspot {
-        left: 30%;
+         left: 50%;
         top: 80%;
-        width: 35%;
-        height: 24%;
+        width: 75%;
+        height: 35%;
     }
 
     .envelope-collection {
