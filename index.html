@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Midnight Letter — LORI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="scene">
+
+    <div class="desk-background"></div>
+    <div class="dark-overlay"></div>
+
+    <div class="snow" id="snow"></div>
+
+    <header class="site-header">
+        <span class="header-symbol">✧</span>
+        THE MIDNIGHT LETTER
+        <span class="header-author">LORI</span>
+    </header>
+
+    <div class="desk-caption">
+        <p>Одно письмо ждёт своего адресата.</p>
+        <span>НАЖМИ НА КОНВЕРТ, ЧТОБЫ ОСТАВИТЬ ПОСЛАНИЕ</span>
+    </div>
+
+    <!-- Clickable envelope -->
+    <button
+        type="button"
+        class="letter-hotspot"
+        id="openEnvelope"
+        aria-label="Открыть письмо">
+    </button>
+
+    <!-- Collection -->
+    <div class="envelope-collection">
+
+        <div class="collection-label">
+            <span>СОБРАННЫЕ ПИСЬМА</span>
+            <span id="letterCount">0</span>
+        </div>
+
+        <div class="envelope-pile" id="envelopePile"></div>
+
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="letterModal">
+
+        <div class="letter-paper" id="letterPaper">
+
+            <button
+                class="close-button"
+                id="closeEnvelope"
+                type="button"
+                aria-label="Закрыть письмо">×</button>
+
+            <div class="paper-decoration">✧</div>
+
+            <p class="paper-eyebrow">A LETTER FOR LORI</p>
+
+            <h1>Дорогой гость,</h1>
+
+            <p class="paper-intro">
+                Перед тем как часы пробьют полночь,
+                оставь несколько слов для меня.
+                Я прочитаю твоё письмо в первый день
+                нового года.
+            </p>
+
+            <form id="wishForm">
+
+                <label for="visitorName">ТВОЁ ИМЯ</label>
+
+                <input
+                    type="text"
+                    id="visitorName"
+                    placeholder="Как тебя зовут?"
+                    maxlength="40"
+                    required>
+
+                <label for="wish">ТВОЁ ПОСЛАНИЕ ДЛЯ LORI</label>
+
+                <textarea
+                    id="wish"
+                    placeholder="Что ты хочешь мне пожелать в новом году?"
+                    maxlength="1500"
+                    required></textarea>
+
+                <button type="submit" class="send-button">
+                    ЗАПЕЧАТАТЬ ПИСЬМО
+                </button>
+
+            </form>
+
+            <div class="paper-footer">
+                <span>С теплом, LORI</span>
+                <span>✧</span>
+            </div>
+
+        </div>
+
+        <!-- Success -->
+        <div class="success-message" id="successMessage">
+
+            <div class="wax-seal">L</div>
+
+            <p class="success-eyebrow">ПИСЬМО ЗАПЕЧАТАНО</p>
+
+            <h2>До встречи в новом году.</h2>
+
+            <p>
+                Твои слова теперь хранятся в моей коллекции.
+            </p>
+
+            <button
+                id="finishButton"
+                class="finish-button"
+                type="button">
+                ВЕРНУТЬСЯ К СТОЛУ
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer class="scene-footer">
+        <span>WINTER EVENING</span>
+        <span>·</span>
+        <span>EST. 2026</span>
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
